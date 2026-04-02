@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proverbs 31 — Privacy Policy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --pink: #F7508A;
+      --pink-deep: #C2305E;
+      --pink-light: #FDE8F1;
+      --pink-mid: #F4C0D1;
+      --green: #5BBF7A;
+      --green-light: #E8F7ED;
+      --cream: #FFF9F5;
+      --wood: #8B4513;
+      --text: #2A1A10;
+      --text-muted: #7A6A62;
+      --border: rgba(247, 80, 138, 0.12);
+      --white: #FFFFFF;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .page-header {
+      background: var(--pink);
+      padding: 48px 24px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: -40px; right: -40px;
+      width: 180px; height: 180px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+    }
+
+    .page-header::after {
+      content: '';
+      position: absolute;
+      bottom: -30px; left: -20px;
+      width: 120px; height: 120px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 50%;
+    }
+
+    .header-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .logo-ring {
+      width: 44px; height: 44px;
+      border: 2px solid rgba(255,255,255,0.6);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: white;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; font-weight: 600;
+    }
+
+    .logo-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px; font-weight: 600;
+      color: white; letter-spacing: 0.5px;
+    }
+
+    .page-header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 600;
+      color: white;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      position: relative; z-index: 1;
+    }
+
+    .header-sub {
+      font-size: 14px;
+      color: rgba(255,255,255,0.75);
+      font-weight: 300;
+      position: relative; z-index: 1;
+    }
+
+    .green-bar {
+      height: 4px;
+      background: var(--green);
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    .highlight-block {
+      background: var(--pink-light);
+      border-left: 4px solid var(--pink);
+      border-radius: 0 14px 14px 0;
+      padding: 18px 22px;
+      margin-bottom: 36px;
+    }
+
+    .highlight-block p {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 17px;
+      color: var(--pink-deep);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .section {
+      margin-bottom: 36px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section:nth-child(2)  { animation-delay: 0.05s; }
+    .section:nth-child(3)  { animation-delay: 0.10s; }
+    .section:nth-child(4)  { animation-delay: 0.15s; }
+    .section:nth-child(5)  { animation-delay: 0.20s; }
+    .section:nth-child(6)  { animation-delay: 0.25s; }
+    .section:nth-child(7)  { animation-delay: 0.30s; }
+    .section:nth-child(8)  { animation-delay: 0.35s; }
+    .section:nth-child(9)  { animation-delay: 0.40s; }
+    .section:nth-child(10) { animation-delay: 0.45s; }
+
+    h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--pink-deep);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin: 18px 0 8px;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      line-height: 1.75;
+    }
+
+    ul {
+      padding-left: 0;
+      list-style: none;
+      margin-bottom: 14px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: var(--text-muted);
+      padding: 6px 0 6px 22px;
+      position: relative;
+      border-bottom: 0.5px solid rgba(247,80,138,0.07);
+      line-height: 1.65;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 14px;
+      width: 7px; height: 7px;
+      background: var(--pink);
+      border-radius: 50%;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 18px;
+      border: 0.5px solid var(--border);
+      padding: 22px 24px;
+      margin-top: 14px;
+    }
+
+    .card-green {
+      background: var(--green-light);
+      border-color: rgba(91,191,122,0.25);
+    }
+
+    a {
+      color: var(--pink);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid var(--pink-mid);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    a:hover {
+      color: var(--pink-deep);
+      border-color: var(--pink-deep);
+    }
+
+    .contact-card {
+      background: var(--pink-light);
+      border: 0.5px solid var(--pink-mid);
+      border-radius: 18px;
+      padding: 24px;
+      margin-top: 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 44px; height: 44px;
+      background: var(--pink);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .contact-info p {
+      margin: 0 0 4px;
+      color: var(--pink-deep);
+    }
+
+    .contact-info a {
+      color: var(--pink);
+      border-bottom-color: var(--pink-mid);
+    }
+
+    .footer-bar {
+      background: var(--pink);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .footer-bar p {
+      color: rgba(255,255,255,0.75);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .footer-bar strong {
+      color: white;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--green-light);
+      color: #1A4A2E;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      border: 0.5px solid rgba(91,191,122,0.3);
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 32px 16px 48px; }
+      .page-header { padding: 36px 20px 32px; }
+      .contact-card { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-header">
+    <div class="header-logo">
+      <div class="logo-ring">P</div>
+      <div class="logo-name">Proverbs 31</div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="header-sub">Proverbs 31 Devotionals · Christian App Empire LLC</p>
+  </div>
+  <div class="green-bar"></div>
+
+  <div class="container">
+
+    <div class="highlight-block">
+      <p>Proverbs 31 is built to encourage every daughter of God. We are equally committed to protecting your privacy. Your diary entries, voice recordings, and personal data remain yours — always.</p>
+    </div>
+
+    <div class="section">
+      <div class="badge">Last Updated: April 2026</div>
+      <h2>1. Information We Collect</h2>
+      <p>Proverbs 31 does not require you to create a separate account. You may sign in using an existing Apple, Google, or Facebook account solely to participate in the community comment section.</p>
+      <h3>What We Store Locally</h3>
+      <div class="card">
+        <ul>
+          <li>Daily diary entries written inside the app</li>
+          <li>Voice prayer recordings you create</li>
+          <li>Verses you save to your Favorites</li>
+          <li>App preferences and notification settings</li>
+        </ul>
+      </div>
+      <h3>What We Store in the Cloud</h3>
+      <div class="card">
+        <ul>
+          <li>Community comments you choose to post publicly</li>
+          <li>Your display name and profile photo from your social login (Apple, Google, or Facebook) — used only to display your name beside your comments</li>
+          <li>Like and engagement counts tied to daily verses</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>2. Social Sign-In</h2>
+      <p>Community participation requires signing in with Apple, Google, or Facebook. We receive only your display name and profile photo from these providers. We do not receive your password, contact list, messages, or any other account data.</p>
+      <div class="card card-green">
+        <ul>
+          <li>Viewing verses, devotionals, and commentary requires no sign-in</li>
+          <li>Your diary and recordings are never shared with other users</li>
+          <li>You may delete your comments at any time</li>
+          <li>You may sign out at any time from the About screen</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>3. Advertising and Tracking</h2>
+      <p>Proverbs 31 uses Google AdMob to display ads, which helps keep the app free for our community. A one-time in-app purchase is available to remove all ads permanently.</p>
+      <h3>App Tracking Transparency (iOS)</h3>
+      <div class="card">
+        <ul>
+          <li>On first launch, iOS will ask for your permission to track activity across apps</li>
+          <li>If you allow tracking: ads may be personalized to your interests</li>
+          <li>If you deny tracking: ads will be non-personalized — the app works exactly the same either way</li>
+          <li>You can change this choice at any time in iOS Settings → Privacy → Tracking</li>
+        </ul>
+      </div>
+      <h3>What AdMob May Collect</h3>
+      <div class="card">
+        <ul>
+          <li>Device identifiers (IDFA if permission granted)</li>
+          <li>Approximate location</li>
+          <li>Ad interaction data</li>
+        </ul>
+      </div>
+      <p>Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></p>
+    </div>
+
+    <div class="section">
+      <h2>4. Data Storage & Security</h2>
+      <p>Diary entries and voice recordings are stored locally on your device only. We do not have access to this data. Community comments and engagement data are stored in Google Firebase Firestore, which is encrypted in transit and at rest.</p>
+      <div class="card">
+        <ul>
+          <li>Local data: stored on-device, never uploaded without your action</li>
+          <li>Community data: stored in Firebase (Google infrastructure)</li>
+          <li>You can delete your comments from within the app at any time</li>
+          <li>To request full data deletion, contact us at the email below</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>5. Third-Party Services</h2>
+      <div class="card">
+        <ul>
+          <li><strong style="color:var(--text);">Google AdMob</strong> — advertising</li>
+          <li><strong style="color:var(--text);">Google Firebase</strong> — authentication and community comments database</li>
+          <li><strong style="color:var(--text);">Apple Sign In</strong> — optional social login</li>
+          <li><strong style="color:var(--text);">Google Sign In</strong> — optional social login</li>
+          <li><strong style="color:var(--text);">Facebook Login</strong> — optional social login</li>
+        </ul>
+      </div>
+      <p>Each provider has its own privacy policy. We encourage you to review them.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Children's Privacy</h2>
+      <p>Proverbs 31 is designed for adult women and is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has submitted information through the app, please contact us immediately.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Your Rights & Choices</h2>
+      <div class="card card-green">
+        <ul>
+          <li>Access or delete your community comments at any time within the app</li>
+          <li>Opt out of personalized ads via iOS Settings → Privacy → Tracking</li>
+          <li>Purchase "Remove Ads" for a one-time ad-free experience</li>
+          <li>Sign out of social login at any time from the About screen</li>
+          <li>Request complete data deletion by contacting us directly</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>8. Changes to This Policy</h2>
+      <p>This privacy policy may be updated as the app evolves with new features. We will update the "Last Updated" date at the top of this page when changes are made. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Contact Us</h2>
+      <p>If you have questions, concerns, or data requests, please reach out to us.</p>
+      <div class="contact-card">
+        <div class="contact-icon">✉</div>
+        <div class="contact-info">
+          <p><strong>Christian App Empire LLC</strong></p>
+          <p><a href="mailto:ChristianAppEmpire@gmail.com">ChristianAppEmpire@gmail.com</a></p>
+          <p style="font-size:13px;color:var(--text-muted);margin-top:4px;">We typically respond within 2–3 business days. God bless you!</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bar">
+    <p><strong>Proverbs 31 Devotionals</strong></p>
+    <p>Developed by Christian App Empire LLC · Copyright 2026, All Rights Reserved</p>
+  </div>
+
+</body>
+</html>
